@@ -2,6 +2,8 @@
 
 A terminal UI pivot-table explorer for your filesystem. Scan any folder and interactively slice and dice files and directories by extension, size, depth, owner, and dates — all without leaving the terminal.
 
+PS: actively vibe coded with Claude Code.
+
 ## What it does
 
 FilePivot scans a directory tree and lets you pivot the results across up to 11 dimensions:
