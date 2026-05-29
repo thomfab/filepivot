@@ -55,7 +55,18 @@ cd filepivot
 cargo build --release
 ```
 
+## Screenshots
+
+**Start screen** — scan in progress and empty pivot table:
+
+![Start screen](docs/Start%20screen.png)
+
+**Dimensions populated** — pivot table with selected dimensions:
+
+![Dimensions populated](docs/Dimensions%20populated.png)
+
 ## Documentation
 
 - [User guide](docs/user-guide.md)
 - [Technical reference](docs/technical.md)
+
